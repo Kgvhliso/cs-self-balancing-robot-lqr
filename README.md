@@ -54,7 +54,7 @@ The controller is tested using an initial pitch disturbance of -10 degrees.
 
 The objective is to observe how the closed-loop system returns to its upright equilibrium position.
 
-![LQR Pitch Response](Images/lqr_pitch_response.png)
+![LQR Pitch Response](lqr_pitch_response.png)
 
 ## Technologies Used
 
